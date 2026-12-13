@@ -43,7 +43,7 @@
 
 **章节覆盖：** 教材 《构建之法 - 现代软件工程》 第四版。
 
-其他内容，参考： [gitee.com/zouxin2025/ASE](https://gitee.com/zouxin2025/ASE/) 
+其他内容，参考： [gitee.com/zouxin2025/ASE](https://gitee.com/zouxin2025/ASE/)
 
 ## 1. 虚拟周课表
 
@@ -158,9 +158,7 @@ PPT 五段结构模板见教学大纲“交付物规范”。
 
 产出：小组问题清单。
 
-sprint 计划做法见课程设计“AI 辅助 sprint 计划”；
-
-sprint 窗口与截止规则见教学大纲。
+sprint 计划做法见课程设计“AI 辅助 sprint 计划”
 
 产出：团队 demo、计划 PPT、10 天 sprint 基准。
 
@@ -178,7 +176,7 @@ sprint 窗口与截止规则见教学大纲。
 
 **第7周**
 
-第7周 · 课1： UX - 用户体验分享 《构建之法》第 12 章
+第7周 · 课1： UX - 用户体验分享 《构建之法》第 12 章。 教案： [gitee.com/zouxin2025/ASE/blob/master/2026-fall-se/hw-design-user-study.md](https://gitee.com/zouxin2025/ASE/blob/master/2026-fall-se/hw-design-user-study.md)
 
 课2: 团队演示 UX
 
@@ -191,6 +189,10 @@ sprint 窗口与截止规则见教学大纲。
  3） 反思（Reflective）层的设计 — 自我形象、个人满足感、回忆。
 
 第7周 · 课3： 关于 UX 的讨论和 pop-quiz， 参考 《构建之法》 第十二章。
+
+对同学设计的反馈：
+
+[gitee.com/zouxin2025/ASE/blob/master/2026-fall-se/homework4-feedback.md](https://gitee.com/zouxin2025/ASE/blob/master/2026-fall-se/homework4-feedback.md)
 
 学生课后作业：完成 5 次sprint 冲刺 （总共 10 天）
 
@@ -246,6 +248,8 @@ Alpha review 要求：   [https://gitee.com/zouxin2025/ASE/blob/master/2026-fall
 **AI 使用政策。** 鼓励使用 AI 和各种工具，除非在特定场合和作业有明确的其他规定。  允许按课程设计要求，把项目需求、个人角色提交 AI，由 AI 给出 10 天 sprint 计划作为基准；其余 AI 使用边界待定。
 
 **评分量规（rubric）。** 参考： [www.cnblogs.com/xinz/p/6819371.html](https://www.cnblogs.com/xinz/p/6819371.html)
+
+简单说： 如果及格分数是 100 - 60， 那么，把所有人的常规分数映射到 100 - 50， 同学可以通过完成 “选作作业” ，挣到 1 - 10 分， 这会加入总分。 这样，如果有同学认为自己被映射到较低的分数，可以完成 “选作作业” 来获得加分，从而避免不及格。
 
 **边界说明。** 本章条款与第1章虚拟周课表配套，截止日期均以虚拟周计；条款变更须同步调整 rubric，并在下一虚拟周课次通知学生。
 
