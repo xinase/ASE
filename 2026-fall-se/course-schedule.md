@@ -168,7 +168,7 @@ sprint 计划做法见课程设计“AI 辅助 sprint 计划”
 
 **第6周 · 课1：讲授： 实战中的软件工程，MSF，创新的迷思。**
 
-6.1 节实战中的软件工程；
+6.1 节：实战中的软件工程； 参考： [mp.weixin.qq.com/s/GTIlNMzLQSmkTBZerZgYDA](https://mp.weixin.qq.com/s/GTIlNMzLQSmkTBZerZgYDA) 我们的软件创新课程， 和博士阶段的学习， 是耗时间的足球比赛，还是 分-局-盘 的点数比赛，我们应该采用什么策略？ 
 
 6.2 - 3  节实战中的软件工程（传说可信度测试）PQ 的测试；
 
